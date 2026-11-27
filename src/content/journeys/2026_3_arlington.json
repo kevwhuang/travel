@@ -16,7 +16,7 @@
         },
         {
             "category": "lodging",
-            "description": "Loews Arlington is a large resort-style hotel and convention center in Arlington's entertainment district, steps from Globe Life Field and AT&T Stadium.",
+            "description": "Loews Arlington is a large resort-style hotel and convention center in the entertainment district of Arlington, Texas, steps from Globe Life Field and AT&T Stadium.",
             "lat": 32.7504067,
             "lng": -97.084981,
             "name": "Loews Arlington Hotel and Convention Center"
@@ -30,7 +30,7 @@
         },
         {
             "category": "nature",
-            "description": "Richard Greene Linear Park is a landscaped promenade with fountains and walking paths through Arlington's stadium district along Johnson Creek.",
+            "description": "Richard Greene Linear Park is a landscaped promenade with fountains and walking paths through the stadium district of Arlington, Texas, along Johnson Creek.",
             "lat": 32.7527542,
             "lng": -97.0854788,
             "name": "Richard Greene Linear Park"
@@ -44,7 +44,7 @@
         },
         {
             "category": "nature",
-            "description": "River Legacy Parks is a 1,300-acre nature preserve along the Trinity River in north Arlington, known for forested trails and wildlife.",
+            "description": "River Legacy Parks is a 1,300-acre nature preserve along the Trinity River in north Arlington, Texas, known for forested trails and wildlife.",
             "lat": 32.7901938,
             "lng": -97.1148197,
             "name": "River Legacy Parks"
@@ -58,14 +58,14 @@
         },
         {
             "category": "shopping",
-            "description": "Grapevine Mills is one of North Texas's largest outlet malls, located in Grapevine near DFW Airport with over 180 stores and attractions.",
+            "description": "Grapevine Mills is one of North Texas's largest outlet malls, located in Grapevine, Texas, near DFW Airport, with over 180 stores and attractions.",
             "lat": 32.965993,
             "lng": -97.0427604,
             "name": "Grapevine Mills"
         },
         {
             "category": "shopping",
-            "description": "Vineyard Vines Outlet is a discount store for the preppy American clothing brand at Tanger Outlets in far north Fort Worth, Texas.",
+            "description": "Vineyard Vines Outlet is a discount store for the preppy American clothing brand at Tanger Outlets in far north Fort Worth.",
             "lat": 33.022207,
             "lng": -97.2819725,
             "name": "Vineyard Vines Outlet"
@@ -86,7 +86,7 @@
         },
         {
             "category": "lodging",
-            "description": "Courtyard by Marriott at Cityview is a modern chain hotel in southwest Fort Worth, Texas, serving as a convenient base near shopping and highways.",
+            "description": "Courtyard by Marriott at Cityview is a modern chain hotel in southwest Fort Worth, serving as an overnight base near shopping and highways.",
             "lat": 32.6821929,
             "lng": -97.4186897,
             "name": "Courtyard by Marriott Fort Worth West at Cityview"
@@ -100,10 +100,10 @@
         },
         {
             "category": "dining",
-            "description": "Hokkaido Ramen & Sushi is a Japanese chain restaurant in Watauga, Texas, specializing in tonkotsu ramen, sushi, and hibachi dishes.",
+            "description": "Hokkaido Ramen & Sushi is a Japanese restaurant chain, and this Watauga, Texas, location specializes in tonkotsu ramen, sushi, and hibachi dishes.",
             "lat": 32.8815261,
             "lng": -97.2591828,
-            "name": "Hokkaido Ramen & Sushi (Watauga)"
+            "name": "Hokkaido Ramen & Sushi Watauga"
         },
         {
             "category": "nature",
@@ -121,7 +121,7 @@
         },
         {
             "category": "dining",
-            "description": "Dave's Hot Chicken is a fast-casual chain location in Georgetown, Texas, serving Nashville-style hot chicken tenders and sliders as a quick road-trip stop.",
+            "description": "Dave's Hot Chicken is a Los Angeles-born fast-casual chain, and this location in Georgetown, Texas, serves Nashville-style hot chicken tenders and sliders.",
             "lat": 30.6325134,
             "lng": -97.698484,
             "name": "Dave's Hot Chicken"

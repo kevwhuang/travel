@@ -45,7 +45,7 @@
         },
         {
             "category": "shopping",
-            "description": "REI is an outdoor recreation co-op store in north Austin, a practical stop for camping, hiking, and climbing gear before desert travel.",
+            "description": "REI is a Seattle-founded outdoor gear co-op, and this store in north Austin stocks camping, hiking, and climbing gear.",
             "lat": 30.389364,
             "lng": -97.740595,
             "name": "REI"
@@ -66,7 +66,7 @@
         },
         {
             "category": "nature",
-            "description": "Enchanted Rock is a massive pink granite dome north of Fredericksburg, Texas, popular for summit hikes and sweeping Hill Country views.",
+            "description": "Enchanted Rock is a massive pink granite dome north of Fredericksburg, Texas, offering summit hikes and sweeping Hill Country views.",
             "lat": 30.5065789,
             "lng": -98.8189304,
             "name": "Enchanted Rock"
@@ -94,28 +94,28 @@
         },
         {
             "category": "nature",
-            "description": "Garner State Park is a popular Texas Hill Country park on the Frio River, known for swimming, hiking, and summertime dances.",
+            "description": "Garner State Park is a Texas Hill Country park on the Frio River, known for swimming, hiking, and summertime dances.",
             "lat": 29.5990117,
             "lng": -99.7439308,
             "name": "Garner State Park"
         },
         {
             "category": "lodging",
-            "description": "Courtyard by Marriott San Angelo is a modern chain hotel in San Angelo, Texas, serving as an overnight base along the route west.",
+            "description": "Courtyard by Marriott San Angelo is a modern chain hotel in San Angelo, Texas, serving as an overnight base.",
             "lat": 31.4401388,
             "lng": -100.4956706,
             "name": "Courtyard by Marriott San Angelo"
         },
         {
             "category": "misc",
-            "description": "H-E-B is a Texas supermarket chain location in San Angelo, Texas, a practical stop for groceries and road-trip supplies.",
+            "description": "H-E-B is a San Antonio-based supermarket chain founded in 1905, and this store in San Angelo, Texas, serves as a grocery stop.",
             "lat": 31.4439109,
             "lng": -100.4787078,
             "name": "H-E-B"
         },
         {
             "category": "dining",
-            "description": "Jason's Deli is a Texas-founded chain restaurant in San Angelo, Texas, known for sandwiches, soups, its salad bar, and free soft-serve ice cream.",
+            "description": "Jason's Deli is a Texas-founded deli chain, and this San Angelo, Texas, location is known for sandwiches, soups, its salad bar, and free soft-serve ice cream.",
             "lat": 31.4283061,
             "lng": -100.4578009,
             "name": "Jason's Deli"
@@ -143,7 +143,7 @@
         },
         {
             "category": "cafes",
-            "description": "Smoothie King is a national smoothie chain location in Odessa, Texas, a quick stop for blended fruit drinks on the road.",
+            "description": "Smoothie King is a national smoothie chain, and this store in Odessa, Texas, serves as a quick stop for blended fruit drinks.",
             "lat": 31.8850747,
             "lng": -102.374304,
             "name": "Smoothie King"
@@ -157,7 +157,7 @@
         },
         {
             "category": "dining",
-            "description": "Buffalo Wild Wings is a national sports-bar chain location in Carlsbad, New Mexico, serving wings, burgers, and beer amid wall-to-wall game screens.",
+            "description": "Buffalo Wild Wings is a national sports-bar chain, and this Carlsbad, New Mexico, location serves wings, burgers, and beer amid wall-to-wall game screens.",
             "lat": 32.435827,
             "lng": -104.2485514,
             "name": "Buffalo Wild Wings"
@@ -193,14 +193,14 @@
         },
         {
             "category": "urban",
-            "description": "Spaceport Roswell is a virtual-reality ride attraction on Main Street in Roswell, New Mexico, simulating journeys to the 1947 UFO crash and Apollo 11.",
+            "description": "Spaceport Roswell is a virtual-reality ride attraction on Main Street in Roswell, New Mexico, simulating the 1947 UFO crash and the Apollo 11 moon mission.",
             "lat": 33.3943949,
             "lng": -104.5223344,
             "name": "Spaceport Roswell"
         },
         {
             "category": "cafes",
-            "description": "The Soft Pretzel and Ice Cream Shop is a downtown Roswell snack spot serving fresh-baked pretzels, hand-dipped ice cream, and homemade fudge.",
+            "description": "The Soft Pretzel and Ice Cream Shop is a snack spot in downtown Roswell, New Mexico, serving fresh-baked pretzels, hand-dipped ice cream, and homemade fudge.",
             "lat": 33.395519,
             "lng": -104.522504,
             "name": "The Soft Pretzel and Ice Cream Shop"
@@ -235,7 +235,7 @@
         },
         {
             "category": "dining",
-            "description": "Kona Grill is an upscale-casual chain restaurant in El Paso, serving American fare, sushi, and cocktails in a contemporary setting.",
+            "description": "Kona Grill is an upscale-casual restaurant chain, and this El Paso location serves American fare, sushi, and cocktails in a contemporary setting.",
             "lat": 31.7699659,
             "lng": -106.3724955,
             "name": "Kona Grill"
@@ -264,7 +264,7 @@
         },
         {
             "category": "lodging",
-            "description": "This address served as a private home-base stay in east El Paso during the journey.",
+            "description": "This address served as a private home-base stay in east El Paso, about 12 miles from downtown.",
             "lat": 31.7657458,
             "lng": -106.2758952,
             "name": "12001 Paseo De Oro Ln"
@@ -314,14 +314,14 @@
         },
         {
             "category": "landmarks",
-            "description": "Prada Marfa is a permanent sculptural art installation resembling a Prada boutique, standing alone along US 90 in the West Texas desert near Valentine.",
+            "description": "Prada Marfa is a permanent sculptural art installation resembling a Prada boutique, standing alone along US 90 in the West Texas desert near Valentine, Texas.",
             "lat": 30.6034606,
             "lng": -104.5184835,
             "name": "Prada Marfa"
         },
         {
             "category": "landmarks",
-            "description": "The Chinati Foundation is a contemporary art museum founded by Donald Judd on a former army fort in Marfa, showcasing large-scale permanent installations.",
+            "description": "The Chinati Foundation is a contemporary art museum founded by Donald Judd on a former army fort in Marfa, Texas, showcasing large-scale permanent installations.",
             "lat": 30.3000247,
             "lng": -104.0260464,
             "name": "The Chinati Foundation"
@@ -371,7 +371,7 @@
         },
         {
             "category": "shopping",
-            "description": "Terlingua Trading Company is a longtime general store and gift shop in Terlingua Ghost Town, adjacent to the famous Starlight Theatre porch.",
+            "description": "Terlingua Trading Company is a longtime general store and gift shop in the ghost town of Terlingua, Texas, adjacent to the Starlight Theatre porch.",
             "lat": 29.3210678,
             "lng": -103.6168976,
             "name": "Terlingua Trading Company"
@@ -385,17 +385,17 @@
         },
         {
             "category": "dining",
-            "description": "DB's Rustic Iron BBQ is a barbecue joint in Terlingua Ghost Town, serving Texas-style brisket and ribs with desert mountain views.",
+            "description": "DB's Rustic Iron BBQ is a barbecue joint in the ghost town of Terlingua, Texas, serving Texas-style brisket and ribs with desert mountain views.",
             "lat": 29.3176253,
             "lng": -103.6104016,
             "name": "DB's Rustic Iron BBQ"
         },
         {
             "category": "misc",
-            "description": "ALON Gas Station is a fuel station in Marathon, Texas, a practical supply stop before the long remote drive into the Big Bend region.",
+            "description": "Alon is a fuel brand, and this station in Marathon, Texas, serves as a practical refueling stop before the long remote drive into the Big Bend region.",
             "lat": 30.2066404,
             "lng": -103.2371846,
-            "name": "ALON Gas Station"
+            "name": "Alon Gas Station"
         },
         {
             "category": "nature",
@@ -407,28 +407,28 @@
         },
         {
             "category": "misc",
-            "description": "AutoZone Auto Parts is a national auto-parts retailer in Alpine, Texas, a practical stop for vehicle supplies on the journey.",
+            "description": "AutoZone is a Memphis-based auto-parts chain, and this store in Alpine, Texas, serves as a practical stop for vehicle supplies.",
             "lat": 30.359316,
             "lng": -103.6537434,
             "name": "AutoZone Auto Parts"
         },
         {
             "category": "dining",
-            "description": "McDonald's is a fast-food chain location in Alpine, Texas, a quick stop for burgers and fries on the road.",
+            "description": "McDonald's is a Chicago-based fast-food chain founded in 1940, and this location in Alpine, Texas, serves as a quick stop for burgers and fries.",
             "lat": 30.3606491,
             "lng": -103.6534075,
             "name": "McDonald's"
         },
         {
             "category": "misc",
-            "description": "ALON Gas Station is a fuel station in Study Butte, Texas, a key refueling stop near Big Bend National Park's west entrance.",
+            "description": "Alon is a fuel brand, and this station in Study Butte, Texas, serves as a practical refueling stop near Big Bend National Park's west entrance.",
             "lat": 29.3291447,
             "lng": -103.5343281,
-            "name": "ALON Gas Station"
+            "name": "Alon Gas Station"
         },
         {
             "category": "landmarks",
-            "description": "Paisano Pete is a giant roadrunner statue in Fort Stockton, Texas, long celebrated as one of the world's largest roadrunners.",
+            "description": "Paisano Pete is a giant roadrunner statue in Fort Stockton, Texas, long known as one of the world's largest roadrunners.",
             "lat": 30.8929252,
             "lng": -102.8788487,
             "name": "Paisano Pete"
@@ -442,7 +442,7 @@
         },
         {
             "category": "lodging",
-            "description": "Drury Inn & Suites North Stone Oak is a mid-scale hotel in northern San Antonio, serving as the journey's city base.",
+            "description": "Drury Inn & Suites North Stone Oak is a mid-scale hotel in north San Antonio, serving as an overnight base.",
             "lat": 29.6108078,
             "lng": -98.4820663,
             "name": "Drury Inn & Suites San Antonio North Stone Oak"
@@ -484,7 +484,7 @@
         },
         {
             "category": "landmarks",
-            "description": "The Alamo is an 18th-century Spanish mission in San Antonio, famed as the site of the pivotal 1836 battle for Texas independence.",
+            "description": "The Alamo is an 18th-century Spanish mission in San Antonio, the site of the pivotal 1836 battle for Texas independence.",
             "lat": 29.4259671,
             "lng": -98.4861419,
             "name": "The Alamo"
@@ -534,28 +534,28 @@
         },
         {
             "category": "misc",
-            "description": "Buc-ee's is a Texas travel-center chain location in New Braunfels, Texas, known as one of the world's largest convenience stores.",
+            "description": "Buc-ee's is a Texas travel-center chain, and this New Braunfels, Texas, store is known as one of the world's largest convenience stores.",
             "lat": 29.7263226,
             "lng": -98.0783589,
             "name": "Buc-ee's"
         },
         {
             "category": "misc",
-            "description": "Target is a national retail chain location in south Austin, a convenient supply stop during the journey.",
+            "description": "Target is a national retail chain, and this store in south Austin serves as a practical stop for supplies.",
             "lat": 30.1633333,
             "lng": -97.7934564,
             "name": "Target"
         },
         {
             "category": "lodging",
-            "description": "Goodnight Ranch is a master-planned residential community in southeast Austin, serving as a private home-base stay for the journey.",
+            "description": "Goodnight Ranch is a master-planned residential community in southeast Austin, serving as a private home-base stay.",
             "lat": 30.1539346,
             "lng": -97.7574711,
             "name": "Goodnight Ranch"
         },
         {
             "category": "misc",
-            "description": "WhiteWater Express Car Wash is a Texas car-wash chain location in north Austin, a quick stop for a post-desert vehicle cleanup.",
+            "description": "WhiteWater Express Car Wash is a Texas car-wash chain, and this north Austin location serves as a quick stop for a post-desert vehicle cleanup.",
             "lat": 30.3850513,
             "lng": -97.6463922,
             "name": "WhiteWater Express Car Wash"

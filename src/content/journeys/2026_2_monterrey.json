@@ -37,7 +37,7 @@
         },
         {
             "category": "urban",
-            "description": "Paseo Santa Lucía is a landscaped artificial riverwalk in Monterrey linking the Macroplaza to Fundidora Park, navigable by sightseeing boats.",
+            "description": "Paseo Santa Lucía is a landscaped artificial riverwalk in Monterrey, linking the Macroplaza to Fundidora Park, navigable by sightseeing boats.",
             "lat": 25.6709747,
             "lng": -100.3061182,
             "name": "Paseo Santa Lucía",
@@ -52,7 +52,7 @@
         },
         {
             "category": "urban",
-            "description": "Cinépolis Galerías Monterrey is a multiplex cinema inside the Galerías Monterrey shopping mall on the city's west side.",
+            "description": "Cinépolis is Mexico's largest cinema chain, and this branch inside the Galerías Monterrey shopping mall in west Monterrey is a multiplex.",
             "lat": 25.680479,
             "lng": -100.355038,
             "name": "Cinépolis Galerías Monterrey"
@@ -66,14 +66,14 @@
         },
         {
             "category": "wellness",
-            "description": "Smart Fit Punta Cero is a branch of the Latin American budget gym chain in eastern Monterrey, offering machines and group classes.",
+            "description": "Smart Fit is Latin America's largest budget gym chain, and this Punta Cero branch in east Monterrey offers machines and group classes.",
             "lat": 25.6764497,
             "lng": -100.2902207,
             "name": "Smart Fit Punta Cero"
         },
         {
             "category": "nature",
-            "description": "Fundidora Park is a vast public park in Monterrey built on a former steel foundry, mixing green space with industrial heritage and museums.",
+            "description": "Fundidora Park is a vast public park in Monterrey, built on a former steel foundry and mixing green space with industrial heritage and museums.",
             "lat": 25.6786078,
             "lng": -100.2842013,
             "name": "Fundidora Park",
@@ -130,7 +130,7 @@
         },
         {
             "category": "misc",
-            "description": "H-E-B Valle Oriente is a large supermarket in San Pedro Garza García, a convenient stop for groceries and travel supplies.",
+            "description": "H-E-B is a San Antonio-based supermarket chain founded in 1905, and this large Valle Oriente branch in San Pedro Garza García serves as a grocery stop.",
             "lat": 25.641632,
             "lng": -100.332814,
             "name": "H-E-B Valle Oriente"
@@ -158,7 +158,7 @@
         },
         {
             "category": "dining",
-            "description": "Taquería Orinoco Centrito Valle is a branch of the Monterrey-born taco chain in San Pedro Garza García, serving its famous norteño-style trompo, res, and chicharrón tacos.",
+            "description": "Taquería Orinoco is a Monterrey-born taco chain, and this Centrito Valle branch in San Pedro Garza García serves its norteño-style trompo, res, and chicharrón tacos.",
             "lat": 25.6602606,
             "lng": -100.3675049,
             "name": "Taquería Orinoco Centrito Valle"
@@ -187,7 +187,7 @@
         },
         {
             "category": "dining",
-            "description": "El Gran Pastor is a classic Monterrey restaurant on Avenida Gonzalitos, renowned for cabrito, the region's signature roast kid goat.",
+            "description": "El Gran Pastor is a classic Monterrey restaurant on Avenida Gonzalitos, specializing in cabrito, the region's signature roast kid goat.",
             "lat": 25.6769701,
             "lng": -100.3526842,
             "name": "El Gran Pastor"

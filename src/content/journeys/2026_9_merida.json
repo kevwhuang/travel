@@ -9,21 +9,21 @@
         },
         {
             "category": "dining",
-            "description": "Hacienda Montejo is a restaurant inside Mérida International Airport serving Yucatecan classics like huevos motuleños to departing travelers.",
+            "description": "Hacienda Montejo is a restaurant inside Mérida International Airport, serving Yucatecan classics like huevos motuleños to departing travelers.",
             "lat": 20.9342342,
             "lng": -89.6633452,
             "name": "Hacienda Montejo"
         },
         {
             "category": "dining",
-            "description": "La Chaya Maya is a popular Yucatecan restaurant in downtown Mérida known for cochinita pibil, papadzules, and handmade tortillas.",
+            "description": "La Chaya Maya is a Yucatecan restaurant in downtown Mérida, known for cochinita pibil, papadzules, and handmade tortillas.",
             "lat": 20.9699203,
             "lng": -89.6238919,
             "name": "La Chaya Maya"
         },
         {
             "category": "lodging",
-            "description": "Erudita is a modern apartment complex with pool and coworking amenities in Temozón Norte, north Mérida, serving as the journey's home base.",
+            "description": "Erudita is a modern apartment complex with pool and coworking amenities in Temozón Norte, north Mérida, serving as a private home-base stay.",
             "lat": 21.0471216,
             "lng": -89.6136922,
             "name": "Erudita"
@@ -51,14 +51,14 @@
         },
         {
             "category": "misc",
-            "description": "Soriana is a major Mexican supermarket chain, with this Altabrisa-area store serving as a convenient grocery stop in Mérida.",
+            "description": "Soriana is a major Mexican supermarket chain, and this Altabrisa-area branch in Mérida serves as a grocery stop.",
             "lat": 21.0192252,
             "lng": -89.5841276,
             "name": "Soriana"
         },
         {
             "category": "shopping",
-            "description": "Calvin Klein is an American fashion brand with a boutique at Plaza Altabrisa in Mérida selling apparel and accessories.",
+            "description": "Calvin Klein is an American fashion brand with a boutique at Plaza Altabrisa in Mérida, selling apparel and accessories.",
             "lat": 21.0167814,
             "lng": -89.5843522,
             "name": "Calvin Klein"
@@ -79,14 +79,14 @@
         },
         {
             "category": "dining",
-            "description": "Domino's is the international pizza-delivery chain, with this Mérida branch serving as a quick and familiar meal stop.",
+            "description": "Domino's is an international pizza-delivery chain, and this branch in Mérida serves as a quick meal stop.",
             "lat": 21.0208701,
             "lng": -89.6204761,
             "name": "Domino's"
         },
         {
             "category": "landmarks",
-            "description": "Paseo de Montejo is Mérida's grand tree-lined boulevard, famed for its French-inspired 19th-century mansions, monuments, and cafes.",
+            "description": "Paseo de Montejo is Mérida's grand tree-lined boulevard, with French-inspired 19th-century mansions, monuments, and cafes.",
             "lat": 20.9823677,
             "lng": -89.6182953,
             "name": "Paseo de Montejo",
@@ -115,14 +115,14 @@
         },
         {
             "category": "dining",
-            "description": "Crabster Seafood & Grill is a seafood restaurant on the Progreso malecón serving fresh ceviches, crab, and Yucatecan-influenced seafood.",
+            "description": "Crabster Seafood & Grill is a seafood restaurant on the Progreso malecón, serving fresh ceviches, crab, and Yucatecan-influenced seafood.",
             "lat": 21.2880342,
             "lng": -89.6605651,
             "name": "Crabster Seafood & Grill"
         },
         {
             "category": "nature",
-            "description": "Playa de Progreso is the Gulf coast beach at Progreso, Yucatán, a popular seaside escape with calm waters and a long malecón.",
+            "description": "Playa de Progreso is the Gulf coast beach at Progreso, Yucatán, a seaside escape with calm waters and a long malecón.",
             "lat": 21.2886968,
             "lng": -89.6602536,
             "name": "Playa de Progreso"
@@ -143,28 +143,28 @@
         },
         {
             "category": "wellness",
-            "description": "Smart Fit City Center is a branch of Latin America's largest budget gym chain, located at the City Center complex in north Mérida.",
+            "description": "Smart Fit is Latin America's largest budget gym chain, and this branch at the City Center complex in north Mérida serves as a workout stop.",
             "lat": 21.0370998,
             "lng": -89.6046659,
             "name": "Smart Fit City Center"
         },
         {
             "category": "cafes",
-            "description": "Lattejus is a cafe in north Mérida serving iced lattes, chai, thick cookies, and health-focused bowls and sandwiches.",
+            "description": "Lattejus is a cafe in north Mérida, serving iced lattes, chai, thick cookies, and health-focused bowls and sandwiches.",
             "lat": 21.0371031,
             "lng": -89.609518,
             "name": "Lattejus"
         },
         {
             "category": "dining",
-            "description": "Cabaña del Pibe is an Argentine steakhouse at La Isla Mérida serving grilled cuts, empanadas, provoleta, and wine.",
+            "description": "Cabaña del Pibe is an Argentine steakhouse at La Isla Mérida, serving grilled cuts, empanadas, provoleta, and wine.",
             "lat": 21.0566086,
             "lng": -89.5954726,
             "name": "Cabaña del Pibe"
         },
         {
             "category": "urban",
-            "description": "Cinépolis La Isla is a multiplex of Mexico's largest cinema chain inside the La Isla shopping center in north Mérida.",
+            "description": "Cinépolis is Mexico's largest cinema chain, and this branch inside the La Isla shopping center in north Mérida is a multiplex.",
             "lat": 21.056972,
             "lng": -89.5961024,
             "name": "Cinépolis La Isla"
@@ -178,28 +178,28 @@
         },
         {
             "category": "shopping",
-            "description": "City 32 is a modern mixed-use development in north Mérida combining a lifestyle shopping plaza, offices, and a Camino Real hotel.",
+            "description": "City 32 is a modern mixed-use development in north Mérida, combining a lifestyle shopping plaza, offices, and a Camino Real hotel.",
             "lat": 21.0372882,
             "lng": -89.6021479,
             "name": "City 32"
         },
         {
             "category": "wellness",
-            "description": "Smart Fit Urban Center is a branch of the popular Latin American gym chain at the Urban Center complex in northeast Mérida.",
+            "description": "Smart Fit is Latin America's largest budget gym chain, and this branch at the Urban Center complex in northeast Mérida serves as a workout stop.",
             "lat": 21.02076,
             "lng": -89.597032,
             "name": "Smart Fit Urban Center"
         },
         {
             "category": "misc",
-            "description": "OXXO Cocoyoles is a branch of Mexico's ubiquitous convenience store chain in north Mérida, a practical stop for snacks and essentials.",
+            "description": "OXXO is Mexico's largest convenience store chain, and this Cocoyoles branch in north Mérida serves as a practical stop for snacks and essentials.",
             "lat": 21.0402879,
             "lng": -89.6016108,
             "name": "OXXO Cocoyoles"
         },
         {
             "category": "cafes",
-            "description": "Clandestino Café is a specialty coffee shop near Paseo de Montejo in Mérida serving pour-over brews and all-day breakfast.",
+            "description": "Clandestino Café is a specialty coffee shop near Paseo de Montejo in Mérida, serving pour-over brews and all-day breakfast.",
             "lat": 20.9808004,
             "lng": -89.6182123,
             "name": "Clandestino Café"
@@ -220,14 +220,14 @@
         },
         {
             "category": "nature",
-            "description": "Gran Parque La Plancha is a large urban park in Mérida built on former railway yards, with gardens, lagoons, and promenades.",
+            "description": "Gran Parque La Plancha is a large urban park in Mérida, built on former railway yards, with gardens, lagoons, and promenades.",
             "lat": 20.9782249,
             "lng": -89.6117489,
             "name": "Gran Parque La Plancha"
         },
         {
             "category": "dining",
-            "description": "Paulo's Pizza is an artisanal pizzeria branch inside Mérida's Gran Parque La Plancha serving wood-fired pizzas, baguettes, and pastas.",
+            "description": "Paulo's Pizza is an artisanal pizzeria branch inside Mérida's Gran Parque La Plancha, serving wood-fired pizzas, baguettes, and pastas.",
             "lat": 20.9786678,
             "lng": -89.6120923,
             "name": "Paulo's Pizza La Plancha"
@@ -241,7 +241,7 @@
         },
         {
             "category": "cafes",
-            "description": "Alma Piedra is a cafe on Calle 50 in Mérida's historic center serving breakfast, brunch, and specialty coffee.",
+            "description": "Alma Piedra is a cafe on Calle 50 in Mérida's historic center, serving breakfast, brunch, and specialty coffee.",
             "lat": 20.9761647,
             "lng": -89.6140176,
             "name": "Alma Piedra Centro"
@@ -262,7 +262,7 @@
         },
         {
             "category": "cafes",
-            "description": "Santagloria is a Spanish bakery and coffee chain whose first Latin American branch serves pastries and breads at Mérida's La Isla mall.",
+            "description": "Santagloria is a Spanish bakery and coffee chain, and this La Isla mall branch in Mérida, its first in Latin America, serves artisan breads and pastries.",
             "lat": 21.0581865,
             "lng": -89.5967369,
             "name": "Santagloria Coffee & Bakery La Isla"
@@ -276,7 +276,7 @@
         },
         {
             "category": "dining",
-            "description": "Izakaya Sushi is a Japanese restaurant in Mérida's La Isla mall serving fresh sushi, sashimi, and shareable izakaya dishes.",
+            "description": "Izakaya Sushi is a Japanese restaurant in Mérida's La Isla mall, serving fresh sushi, sashimi, and shareable izakaya dishes.",
             "lat": 21.0564516,
             "lng": -89.5957318,
             "name": "Izakaya Sushi"
@@ -290,14 +290,14 @@
         },
         {
             "category": "shopping",
-            "description": "Galerías Mérida is a large enclosed shopping mall in northwest Mérida anchored by Liverpool, with fashion retailers, dining, and a cinema.",
+            "description": "Galerías Mérida is a large enclosed shopping mall in northwest Mérida, anchored by Liverpool, with fashion retailers, dining, and a cinema.",
             "lat": 21.0391303,
             "lng": -89.6309493,
             "name": "Galerías Mérida"
         },
         {
             "category": "shopping",
-            "description": "Zara is the Spanish fast-fashion chain's clothing store inside the Galerías Mérida shopping mall, a practical shopping stop.",
+            "description": "Zara is a Spanish fast-fashion chain, and this store inside the Galerías Mérida shopping mall serves as a practical shopping stop.",
             "lat": 21.0394208,
             "lng": -89.6322313,
             "name": "Zara"
@@ -325,7 +325,7 @@
         },
         {
             "category": "dining",
-            "description": "Thai Thai is a Thai restaurant in Mérida's Emiliano Zapata Norte neighborhood specializing in pad thai, curries, and som tam.",
+            "description": "Thai Thai is a Thai restaurant in Mérida's Emiliano Zapata Norte neighborhood, specializing in pad thai, curries, and som tam.",
             "lat": 21.0088148,
             "lng": -89.6126726,
             "name": "Thai Thai"
@@ -346,7 +346,7 @@
         },
         {
             "category": "dining",
-            "description": "Kinich is a renowned Yucatecan restaurant in Izamal near the Kinich Kak Moo pyramid, serving regional classics like cochinita pibil.",
+            "description": "Kinich is a Yucatecan restaurant in Izamal near the Kinich Kak Moo pyramid, serving regional classics like cochinita pibil.",
             "lat": 20.9359346,
             "lng": -89.0183336,
             "name": "Restaurante Kinich"
@@ -360,14 +360,14 @@
         },
         {
             "category": "landmarks",
-            "description": "The Convento de San Antonio de Padua is a 16th-century Franciscan monastery in Izamal built atop a Maya platform, famed for its vast atrium.",
+            "description": "The Convento de San Antonio de Padua is a 16th-century Franciscan monastery in Izamal, built atop a Maya platform and known for its vast atrium.",
             "lat": 20.932485,
             "lng": -89.018042,
             "name": "Convento de San Antonio de Padua"
         },
         {
             "category": "dining",
-            "description": "Trattoria La Pasta is an Italian restaurant on Paseo de Montejo in Mérida serving homemade pastas and wood-fired pizzas.",
+            "description": "Trattoria La Pasta is an Italian restaurant on Paseo de Montejo in Mérida, serving homemade pastas and wood-fired pizzas.",
             "lat": 20.9797055,
             "lng": -89.6190071,
             "name": "Trattoria La Pasta Montejo"

@@ -101,21 +101,21 @@
         },
         {
             "category": "urban",
-            "description": "Cinépolis Altabrisa is a 10-screen multiplex of Mexico's largest cinema chain at Plaza Altabrisa in northeast Mérida, alongside a four-screen VIP complex.",
+            "description": "Cinépolis is Mexico's largest cinema chain, and this branch inside Plaza Altabrisa in northeast Mérida is a 10-screen multiplex alongside a four-screen VIP complex.",
             "lat": 21.0186148,
             "lng": -89.5850239,
             "name": "Cinépolis Mérida Altabrisa"
         },
         {
             "category": "dining",
-            "description": "P.F. Chang's is an Asian-inspired restaurant chain, and this location inside Plaza Altabrisa in northeast Mérida serves lettuce wraps and Mongolian beef.",
+            "description": "P.F. Chang's is an Asian-inspired restaurant chain, and this branch inside Plaza Altabrisa in northeast Mérida serves lettuce wraps and Mongolian beef.",
             "lat": 21.0192848,
             "lng": -89.5841539,
             "name": "P.F. Chang's"
         },
         {
             "category": "misc",
-            "description": "Soriana is a major Mexican supermarket chain, with this Altabrisa-area store serving as a convenient grocery stop in Mérida.",
+            "description": "Soriana is a major Mexican supermarket chain, and this Altabrisa-area branch in Mérida serves as a grocery stop.",
             "lat": 21.0192252,
             "lng": -89.5841276,
             "name": "Soriana"
@@ -125,7 +125,7 @@
             "description": "Once22 is an Italian-Argentine fusion restaurant at Plaza Town Square in north Mérida, serving wood-fired empanadas, grilled cuts, and pastas.",
             "lat": 21.035935,
             "lng": -89.6063536,
-            "name": "Once22 Fusión Italo-Argentino"
+            "name": "Once22"
         },
         {
             "category": "cafes",
@@ -276,7 +276,7 @@
         },
         {
             "category": "dining",
-            "description": "Teya Viva is a branch of Hacienda Teya's Yucatecan restaurant, serving cochinita pibil and poc chuc at Mérida's Paseo 60 complex.",
+            "description": "Teya Viva is Hacienda Teya's Yucatecan restaurant branch at the Paseo 60 complex in Mérida, serving cochinita pibil and poc chuc.",
             "lat": 20.9837794,
             "lng": -89.6197944,
             "name": "Teya Viva"

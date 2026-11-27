@@ -79,21 +79,21 @@
         },
         {
             "category": "misc",
-            "description": "Target is a national retail chain, with this Laredo, Texas, store serving as a practical stop for supplies and travel essentials.",
+            "description": "Target is a national retail chain, and this store in Laredo, Texas, serves as a practical stop for supplies.",
             "lat": 27.5159282,
             "lng": -99.4520874,
             "name": "Target"
         },
         {
             "category": "lodging",
-            "description": "Ramada by Wyndham & Suites South Padre Island is a mid-range hotel on Padre Boulevard, a short walk from the island's Gulf beaches.",
+            "description": "Ramada by Wyndham & Suites South Padre Island is a mid-scale hotel on Padre Boulevard in South Padre Island, Texas, a short walk from the island's Gulf beaches.",
             "lat": 26.1321455,
             "lng": -97.170524,
             "name": "Ramada by Wyndham & Suites South Padre Island"
         },
         {
             "category": "misc",
-            "description": "Stripes is a South Texas convenience store and gas station chain, with this South Padre Island location serving as a quick stop for fuel and snacks.",
+            "description": "Stripes is a South Texas convenience store and gas station chain, with this South Padre Island, Texas, location serving as a quick stop for fuel and snacks.",
             "lat": 26.122616,
             "lng": -97.1697045,
             "name": "Stripes"
@@ -121,7 +121,7 @@
         },
         {
             "category": "nature",
-            "description": "Queen Isabella Memorial Park is a small waterfront park at the foot of the Queen Isabella Causeway on South Padre Island, offering fishing and Laguna Madre views.",
+            "description": "Queen Isabella Memorial Park is a small waterfront park at the foot of the Queen Isabella Causeway on South Padre Island, Texas, offering fishing and Laguna Madre views.",
             "lat": 26.0847908,
             "lng": -97.166284,
             "name": "Queen Isabella Memorial Park"
@@ -135,7 +135,7 @@
         },
         {
             "category": "dining",
-            "description": "LongBoard Bar and Grill is a waterfront restaurant on South Padre Island, offering fresh seafood, burgers, and daily live music.",
+            "description": "LongBoard Bar and Grill is a waterfront restaurant on South Padre Island, Texas, offering fresh seafood, burgers, and daily live music.",
             "lat": 26.0969544,
             "lng": -97.1683511,
             "name": "LongBoard Bar and Grill"
@@ -178,7 +178,7 @@
         },
         {
             "category": "nature",
-            "description": "Boca Chica Beach is an undeveloped Gulf Coast beach at the Texas-Mexico border, popular for viewing nearby SpaceX Starship launches.",
+            "description": "Boca Chica Beach is an undeveloped Gulf Coast beach at the Texas-Mexico border, serving as a viewing spot for nearby SpaceX Starship launches.",
             "lat": 25.9965454,
             "lng": -97.1500755,
             "name": "Boca Chica Beach"
@@ -220,7 +220,7 @@
         },
         {
             "category": "lodging",
-            "description": "Quality Inn Ingleside is a budget chain hotel in Ingleside, Texas, serving as a practical overnight base near Corpus Christi Bay.",
+            "description": "Quality Inn Ingleside is a chain hotel in Ingleside, Texas, serving as a practical overnight base near Corpus Christi Bay.",
             "lat": 27.884342,
             "lng": -97.216779,
             "name": "Quality Inn Ingleside"
@@ -263,7 +263,7 @@
         },
         {
             "category": "dining",
-            "description": "sMAC'n Noodles is an eatery at Seguin Schoolyard specializing in customizable macaroni and cheese bowls with inventive mix-ins.",
+            "description": "sMAC'n Noodles is an eatery at Seguin Schoolyard in downtown Seguin, Texas, specializing in customizable macaroni and cheese bowls with inventive mix-ins.",
             "lat": 29.5705612,
             "lng": -97.9707854,
             "name": "sMAC'n Noodles"

@@ -2,7 +2,7 @@
     "markers": [
         {
             "category": "lodging",
-            "description": "Rockwood Apartment Homes is an apartment community in north Austin, serving as a private home-base stay for the journey.",
+            "description": "Rockwood Apartment Homes is an apartment community in north Austin, serving as a private home-base stay.",
             "lat": 30.3684651,
             "lng": -97.7296492,
             "name": "Rockwood Apartment Homes"
@@ -16,7 +16,7 @@
         },
         {
             "category": "lodging",
-            "description": "This address served as a private home-base stay in Amarillo, Texas, during the Panhandle portion of the journey.",
+            "description": "This address served as a private home-base stay in Amarillo, Texas, on the Llano Estacado in the Panhandle.",
             "lat": 35.1582566,
             "lng": -101.8520152,
             "name": "4803 Mc Kinley Ln"
@@ -30,7 +30,7 @@
         },
         {
             "category": "nature",
-            "description": "Palo Duro Canyon State Park near Amarillo protects the second-largest canyon in the United States, famed for red-rock cliffs and the Lighthouse formation.",
+            "description": "Palo Duro Canyon State Park is a park near Amarillo, Texas, protecting the second-largest canyon in the United States, with red-rock cliffs and the Lighthouse formation.",
             "lat": 34.9372503,
             "lng": -101.6589305,
             "name": "Palo Duro Canyon State Park",
@@ -45,14 +45,14 @@
         },
         {
             "category": "landmarks",
-            "description": "Cadillac Ranch is a public art installation west of Amarillo where 10 graffiti-covered Cadillacs stand buried nose-first in a field.",
+            "description": "Cadillac Ranch is a public art installation west of Amarillo, Texas, where 10 graffiti-covered Cadillacs stand buried nose-first in a field.",
             "lat": 35.1872366,
             "lng": -101.9870486,
             "name": "Cadillac Ranch"
         },
         {
             "category": "dining",
-            "description": "Jimmy's Egg is a regional breakfast and lunch chain restaurant in Amarillo, Texas, serving omelets, pancakes, and classic diner fare.",
+            "description": "Jimmy's Egg is a regional breakfast and lunch chain, and this Amarillo, Texas, location serves omelets, pancakes, and classic diner fare.",
             "lat": 35.1731981,
             "lng": -101.9388684,
             "name": "Jimmy's Egg"

@@ -33,7 +33,7 @@
             "description": "Joe's Italian Grill is an Italian restaurant on West Church Street in Livingston, Texas, serving pizza, calzones, and lobster ravioli in Alfredo sauce.",
             "lat": 30.7139659,
             "lng": -94.9572191,
-            "name": "Joe's Italian Grill & Pizza"
+            "name": "Joe's Italian Grill"
         },
         {
             "category": "lodging",
@@ -114,7 +114,7 @@
         },
         {
             "category": "misc",
-            "description": "Walmart is an Arkansas-based retail chain, with this Nelson Road Supercenter in Lake Charles, Louisiana, serving as a practical stop for supplies.",
+            "description": "Walmart is an Arkansas-based retail chain, and this Nelson Road Supercenter in Lake Charles, Louisiana, serves as a practical stop for supplies.",
             "lat": 30.1950351,
             "lng": -93.2461061,
             "name": "Walmart Supercenter"

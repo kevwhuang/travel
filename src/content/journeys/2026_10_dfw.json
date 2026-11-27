@@ -37,7 +37,7 @@
         },
         {
             "category": "cafes",
-            "description": "Smoothie King is a national smoothie chain, with this South 4th Street store in Waco, Texas, serving as a quick stop for blended fruit drinks.",
+            "description": "Smoothie King is a national smoothie chain, and this South 4th Street store in Waco, Texas, serves as a quick stop for blended fruit drinks.",
             "lat": 31.551705,
             "lng": -97.124694,
             "name": "Smoothie King"
@@ -79,7 +79,7 @@
         },
         {
             "category": "dining",
-            "description": "Waffle House is a Georgia-founded 24-hour diner chain, with this Brown Trail location in Bedford, Texas, serving as a quick breakfast stop.",
+            "description": "Waffle House is a Georgia-founded 24-hour diner chain, and this Brown Trail location in Bedford, Texas, serves as a quick breakfast stop.",
             "lat": 32.8381345,
             "lng": -97.1607396,
             "name": "Waffle House"
@@ -110,7 +110,7 @@
             "description": "Sikhay Thai Lao Restaurant is a family-owned eatery on Northeast 28th Street in Fort Worth, serving red curry, drunken noodles, and Lao sausage.",
             "lat": 32.795413,
             "lng": -97.299395,
-            "name": "Sikhay Thai Lao Restaurant & Boba Tea & Pho"
+            "name": "Sikhay Thai Lao Restaurant"
         },
         {
             "category": "landmarks",
@@ -124,7 +124,7 @@
             "description": "Stockyards Station is a shopping and dining hub on East Exchange Avenue in Fort Worth, with more than 20 shops and restaurants selling cowboy gear.",
             "lat": 32.7886906,
             "lng": -97.3452484,
-            "name": "Fort Worth Stockyards Station"
+            "name": "Stockyards Station"
         },
         {
             "category": "shopping",
@@ -135,7 +135,7 @@
         },
         {
             "category": "dining",
-            "description": "Waffle House is a Georgia-founded 24-hour diner chain, and this Huffman Drive location in Euless, Texas, serves as a quick Southern breakfast stop.",
+            "description": "Waffle House is a Georgia-founded 24-hour diner chain, and this Huffman Drive location in Euless, Texas, serves as a quick breakfast stop.",
             "lat": 32.8374301,
             "lng": -97.0852734,
             "name": "Waffle House"
@@ -170,14 +170,14 @@
         },
         {
             "category": "misc",
-            "description": "Kroger is a major American supermarket chain, with this Addison, Texas, store off Belt Line Road serving as a grocery and pharmacy stop.",
+            "description": "Kroger is a major American supermarket chain, and this store off Belt Line Road in Addison, Texas, serves as a grocery and pharmacy stop.",
             "lat": 32.9505367,
             "lng": -96.8528509,
             "name": "Kroger"
         },
         {
             "category": "dining",
-            "description": "Cheba Hut is a cannabis-themed toasted-sub chain, with this Denton shop by the University of North Texas serving as a quick meal stop.",
+            "description": "Cheba Hut is a cannabis-themed toasted-sub chain, with this shop by the University of North Texas in Denton, Texas, serving as a quick meal stop.",
             "lat": 33.2065536,
             "lng": -97.1497347,
             "name": "Cheba Hut Toasted Subs"
@@ -191,14 +191,14 @@
         },
         {
             "category": "cafes",
-            "description": "Smoothie King is a national smoothie chain, with this Aubrey, Texas, store on University Drive serving as a quick stop for blended drinks.",
+            "description": "Smoothie King is a national smoothie chain, and this University Drive store in Aubrey, Texas, serves as a quick stop for blended fruit drinks.",
             "lat": 33.2212799,
             "lng": -96.9320793,
             "name": "Smoothie King"
         },
         {
             "category": "wellness",
-            "description": "LA Fitness is a national gym chain of nearly 700 locations, and this Carrollton, Texas, club on Midway Road serves as a workout stop.",
+            "description": "LA Fitness is a national gym chain, and this Midway Road club in Carrollton, Texas, serves as a workout stop.",
             "lat": 33.0249539,
             "lng": -96.841735,
             "name": "LA Fitness"
@@ -212,7 +212,7 @@
         },
         {
             "category": "cafes",
-            "description": "Native Coffee Co. is a roastery cafe in Farmers Branch, Texas, serving as a showroom for Colombian producer Diego Bermudez's coffees.",
+            "description": "Native Coffee Co. is a roastery cafe in Farmers Branch, Texas, serving as a showroom for Colombian producer Diego Bermúdez's coffees.",
             "lat": 32.9334027,
             "lng": -96.8353891,
             "name": "Native Coffee Co."
@@ -254,7 +254,7 @@
         },
         {
             "category": "cafes",
-            "description": "Smoothie King is an international smoothie chain, and this North Cedar Ridge Drive store in Duncanville, Texas, serves as a quick blended-drink stop.",
+            "description": "Smoothie King is a national smoothie chain, and this North Cedar Ridge Drive store in Duncanville, Texas, serves as a quick stop for blended fruit drinks.",
             "lat": 32.6520112,
             "lng": -96.9261204,
             "name": "Smoothie King"
@@ -282,7 +282,7 @@
         },
         {
             "category": "wellness",
-            "description": "LA Fitness is a national gym chain, and this Plano club along the President George Bush Turnpike offers weights, cardio, and an indoor pool.",
+            "description": "LA Fitness is a national gym chain, and this President George Bush Turnpike club in Plano offers weights, cardio, and an indoor pool.",
             "lat": 33.0004675,
             "lng": -96.7632905,
             "name": "LA Fitness"
@@ -296,7 +296,7 @@
         },
         {
             "category": "dining",
-            "description": "P.F. Chang's is an Asian-inspired restaurant chain, with this Grandscape location in The Colony, Texas, serving lettuce wraps and Mongolian beef.",
+            "description": "P.F. Chang's is an Asian-inspired restaurant chain, and this Grandscape location in The Colony, Texas, serves lettuce wraps and Mongolian beef.",
             "lat": 33.0741201,
             "lng": -96.8616425,
             "name": "P.F. Chang's"
@@ -338,7 +338,7 @@
         },
         {
             "category": "misc",
-            "description": "QuikTrip is a Tulsa-based convenience store chain, with this Weatherford, Texas, location serving as a quick stop for fuel and snacks.",
+            "description": "QuikTrip is a Tulsa-based convenience store chain, and this store in Weatherford, Texas, serves as a quick stop for fuel and snacks.",
             "lat": 32.7296019,
             "lng": -97.8199625,
             "name": "QuikTrip"
@@ -373,14 +373,14 @@
         },
         {
             "category": "misc",
-            "description": "QuikTrip is a Tulsa-based convenience store chain, with this Hurst, Texas, location serving as a practical stop for fuel and snacks.",
+            "description": "QuikTrip is a Tulsa-based convenience store chain, and this store in Hurst, Texas, serves as a quick stop for fuel and snacks.",
             "lat": 32.8095585,
             "lng": -97.2069343,
             "name": "QuikTrip"
         },
         {
             "category": "lodging",
-            "description": "La Quinta Inn & Suites by Wyndham Dallas Las Colinas is a mid-scale hotel in Irving with free breakfast and a weekday-daytime DFW Airport shuttle.",
+            "description": "La Quinta Inn & Suites by Wyndham Dallas Las Colinas is a mid-scale hotel in Irving, Texas, with free breakfast and a weekday-daytime DFW Airport shuttle.",
             "lat": 32.8655667,
             "lng": -96.9603485,
             "name": "La Quinta Inn & Suites by Wyndham Dallas Las Colinas"
@@ -422,7 +422,7 @@
         },
         {
             "category": "misc",
-            "description": "Target is a national retail chain, with this Irving, Texas, store on Airport Freeway serving as a practical stop for supplies.",
+            "description": "Target is a national retail chain, and this Airport Freeway store in Irving, Texas, serves as a practical stop for supplies.",
             "lat": 32.8396709,
             "lng": -96.9905518,
             "name": "Target"
@@ -457,7 +457,7 @@
         },
         {
             "category": "dining",
-            "description": "Shake Shack is a New York-born fast-casual chain, with this Southlake, Texas, location on Central Avenue serving ShackBurgers and milkshakes.",
+            "description": "Shake Shack is a New York-born fast-casual chain, and this Central Avenue location in Southlake, Texas, serves ShackBurgers, milkshakes, and frozen custard.",
             "lat": 32.9417089,
             "lng": -97.1287474,
             "name": "Shake Shack Southlake"
@@ -485,7 +485,7 @@
         },
         {
             "category": "misc",
-            "description": "QuikTrip is a Tulsa-based convenience store chain, and this East Division Street store in Arlington, Texas, serves as a stop for fuel and snacks.",
+            "description": "QuikTrip is a Tulsa-based convenience store chain, and this East Division Street store in Arlington, Texas, serves as a quick stop for fuel and snacks.",
             "lat": 32.7397227,
             "lng": -97.0966824,
             "name": "QuikTrip"
@@ -509,7 +509,7 @@
             "description": "Zong Po Sai is a Taiwanese restaurant on Coit Road in Plano, known for authentic dishes like braised pork rice and night market steak.",
             "lat": 33.029338,
             "lng": -96.7716796,
-            "name": "Zong Po Sai / Imperial Feast Asian Fusion-Social Dining"
+            "name": "Zong Po Sai / Imperial Feast"
         },
         {
             "category": "lodging",
@@ -549,7 +549,7 @@
         },
         {
             "category": "misc",
-            "description": "QuikTrip is a Tulsa-based convenience store chain, with this Garland Road store in Dallas serving as a quick stop for fuel and snacks.",
+            "description": "QuikTrip is a Tulsa-based convenience store chain, and this Garland Road store in Dallas serves as a quick stop for fuel and snacks.",
             "lat": 32.8116408,
             "lng": -96.7272617,
             "name": "QuikTrip"

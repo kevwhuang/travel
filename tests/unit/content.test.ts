@@ -282,9 +282,10 @@ describe('schemas', () => {
 });
 
 describe('json files', () => {
-    test('files end without a trailing newline', () => {
+    test('files end with exactly one trailing newline', () => {
         for (const { name, raw } of allFiles) {
-            expect(raw.endsWith('\n'), name).toBe(false);
+            expect(raw.endsWith('\n'), name).toBe(true);
+            expect(raw.endsWith('\n\n'), name).toBe(false);
         }
     });
 

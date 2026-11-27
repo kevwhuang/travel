@@ -16,7 +16,7 @@
         },
         {
             "category": "misc",
-            "description": "Safeway is an Albertsons-owned supermarket chain, with this Fairwood Shopping Center store near Renton, Washington, serving as a grocery stop.",
+            "description": "Safeway is an Albertsons-owned supermarket chain, and this Fairwood Shopping Center store near Renton, Washington, serves as a grocery stop.",
             "lat": 47.4474284,
             "lng": -122.1524522,
             "name": "Safeway"
@@ -79,7 +79,7 @@
         },
         {
             "category": "dining",
-            "description": "Dave's Hot Chicken is a Los Angeles-born fast-casual chain, and this location at The Commons in Federal Way, Washington, serves as a quick meal stop.",
+            "description": "Dave's Hot Chicken is a Los Angeles-born fast-casual chain, and this location at The Commons in Federal Way, Washington, serves Nashville-style hot chicken tenders and sliders.",
             "lat": 47.3127578,
             "lng": -122.3117761,
             "name": "Dave's Hot Chicken"
@@ -191,7 +191,7 @@
             "name": "Fremont Troll"
         },
         {
-            "category": "urban",
+            "category": "misc",
             "description": "Argosy Cruises is a Seattle cruise operator founded in 1949, running one-hour guided tours of Elliott Bay from Pier 55 on the downtown waterfront.",
             "lat": 47.604884,
             "lng": -122.3399759,
@@ -292,13 +292,13 @@
         {
             "category": "misc",
             "description": "This address marks a private residential visit on 21st Pl NE in Seattle's Wedgwood neighborhood.",
-            "lat": 47.690916,
-            "lng": -122.306085,
+            "lat": 47.69,
+            "lng": -122.3,
             "name": "21st Pl NE"
         },
         {
             "category": "dining",
-            "description": "The Original Pancake House is a Portland-born breakfast chain, with this Maple Valley, Washington, location serving Dutch Baby and apple pancakes.",
+            "description": "The Original Pancake House is a Portland-born breakfast chain, and this location in Maple Valley, Washington, serves its signature Dutch Baby and apple pancakes.",
             "lat": 47.3610917,
             "lng": -122.0187167,
             "name": "The Original Pancake House"

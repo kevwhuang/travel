@@ -9,7 +9,7 @@
         },
         {
             "category": "dining",
-            "description": "Los Taquitos de PM Altabrisa is a branch of a local taqueria chain in northeast Mérida, serving al pastor tacos and Yucatecan cochinita.",
+            "description": "Los Taquitos de PM is a local taqueria chain, and this Altabrisa branch in northeast Mérida serves al pastor tacos and Yucatecan cochinita.",
             "lat": 21.0269091,
             "lng": -89.5725323,
             "name": "Los Taquitos de PM Altabrisa"
@@ -30,7 +30,7 @@
         },
         {
             "category": "misc",
-            "description": "Walmart is a large supermarket in northern Mérida, a practical stop for groceries and travel supplies.",
+            "description": "Walmart is an Arkansas-based retail chain, and this large supermarket branch in north Mérida serves as a practical stop for supplies.",
             "lat": 20.9863529,
             "lng": -89.6163864,
             "name": "Walmart"
@@ -51,7 +51,7 @@
         },
         {
             "category": "landmarks",
-            "description": "Uxmal is a UNESCO-listed ancient Maya city in the Puuc hills of Yucatán, famed for the Pyramid of the Magician and ornate stone facades.",
+            "description": "Uxmal is a UNESCO-listed ancient Maya city in the Puuc hills of Yucatán, preserving the Pyramid of the Magician and ornate stone facades.",
             "lat": 20.3610446,
             "lng": -89.7707859,
             "name": "Uxmal Archaeological Zone"
@@ -100,7 +100,7 @@
         },
         {
             "category": "landmarks",
-            "description": "Xplor Park is an adventure theme park near Playa del Carmen built around caverns and cenotes, offering ziplines, amphibious vehicles, and underground river swims.",
+            "description": "Xplor Park is an adventure theme park near Playa del Carmen, built around caverns and cenotes and offering ziplines, amphibious vehicles, and underground river swims.",
             "lat": 20.5934505,
             "lng": -87.1255111,
             "name": "Xplor Park"
@@ -121,7 +121,7 @@
         },
         {
             "category": "urban",
-            "description": "Tulum is a coastal town in Quintana Roo famous for its clifftop Maya ruins, white-sand beaches, and nearby cenotes.",
+            "description": "Tulum is a coastal town in Quintana Roo, known for its clifftop Maya ruins, white-sand beaches, and nearby cenotes.",
             "lat": 20.2113889,
             "lng": -87.4653889,
             "name": "Tulum",
@@ -129,7 +129,7 @@
         },
         {
             "category": "nature",
-            "description": "Playa Akumal is a sheltered white-sand bay on the Riviera Maya renowned for snorkeling alongside green sea turtles in shallow seagrass beds.",
+            "description": "Playa Akumal is a sheltered white-sand bay on the Riviera Maya, offering snorkeling alongside green sea turtles in shallow seagrass beds.",
             "lat": 20.396204,
             "lng": -87.3138854,
             "name": "Playa Akumal"
@@ -192,7 +192,7 @@
         },
         {
             "category": "transit",
-            "description": "The ADO station in Bacalar is the lagoon town's main bus stop, connecting travelers to Chetumal, Tulum, and the rest of Quintana Roo.",
+            "description": "The ADO terminal in Bacalar is the lagoon town's main intercity bus station, linking Bacalar with Chetumal, Tulum, and the rest of Quintana Roo.",
             "lat": 18.6901343,
             "lng": -88.3903437,
             "name": "ADO Bacalar"
@@ -255,7 +255,7 @@
         },
         {
             "category": "dining",
-            "description": "Secret Beach Waterpark Bar & Grill is a beach bar on Ambergris Caye's Secret Beach featuring Belize's first floating inflatable waterpark obstacle course.",
+            "description": "Secret Beach Waterpark Bar & Grill is a beach bar on Ambergris Caye's Secret Beach, featuring Belize's first floating inflatable waterpark obstacle course.",
             "lat": 17.9745478,
             "lng": -87.9710192,
             "name": "Secret Beach Waterpark Bar & Grill"
@@ -283,7 +283,7 @@
         },
         {
             "category": "nature",
-            "description": "Hol Chan Marine Reserve is a protected reef channel off Ambergris Caye, Belize, famed for snorkeling with nurse sharks, rays, and sea turtles.",
+            "description": "Hol Chan Marine Reserve is a protected reef channel off Ambergris Caye, Belize, where snorkelers swim with nurse sharks, rays, and sea turtles.",
             "lat": 17.862776,
             "lng": -87.9784716,
             "name": "Hol Chan Marine Reserve",
@@ -312,7 +312,7 @@
         },
         {
             "category": "nature",
-            "description": "Shark Ray Alley is a shallow snorkeling site in Belize's Hol Chan Marine Reserve, renowned for close encounters with nurse sharks and stingrays.",
+            "description": "Shark Ray Alley is a shallow snorkeling site in Belize's Hol Chan Marine Reserve, known for close encounters with nurse sharks and stingrays.",
             "lat": 17.8414621,
             "lng": -87.9865388,
             "name": "Shark Ray Alley"
@@ -333,7 +333,7 @@
         },
         {
             "category": "transit",
-            "description": "Caribbean Sprinter's San Pedro terminal is a water-taxi dock on Ambergris Caye serving fast ferries to Caye Caulker and Belize City.",
+            "description": "Caribbean Sprinter's San Pedro terminal is a water-taxi dock on Ambergris Caye, serving fast ferries to Caye Caulker and Belize City.",
             "lat": 17.9198496,
             "lng": -87.960697,
             "name": "Caribbean Sprinter San Pedro"
@@ -411,14 +411,14 @@
         },
         {
             "category": "transit",
-            "description": "The northern border crossing at Santa Elena, Belize, connects Corozal District with Subteniente López near Chetumal, Mexico, over the Río Hondo.",
+            "description": "The Mexico-Belize border crossing at Santa Elena, Belize, connects Corozal District with Subteniente López near Chetumal, Mexico, over the Río Hondo.",
             "lat": 18.4862247,
             "lng": -88.4003432,
-            "name": "Northern Border"
+            "name": "Mexico-Belize Border Crossing"
         },
         {
             "category": "transit",
-            "description": "The ADO terminal in Chetumal, Mexico, is the city's main intercity bus station, linking the Yucatán Peninsula with routes toward Belize.",
+            "description": "The ADO terminal in Chetumal is the city's main intercity bus station, linking the Yucatán Peninsula with routes toward Belize.",
             "lat": 18.5187906,
             "lng": -88.3134685,
             "name": "ADO Terminal Chetumal"
@@ -432,14 +432,14 @@
         },
         {
             "category": "dining",
-            "description": "Fuego Real is a Brazilian rodizio-style buffet restaurant in Mérida, Mexico, offering grilled meats, live music, and family dining.",
+            "description": "Fuego Real is a Brazilian rodizio-style buffet restaurant in Mérida, offering grilled meats, live music, and family dining.",
             "lat": 21.0141726,
             "lng": -89.6085565,
             "name": "Fuego Real"
         },
         {
             "category": "cafes",
-            "description": "Justo Bread Studio is an artisan bakery and cafe on Paseo de Montejo in Mérida, Mexico, specializing in daily sourdough and pastries.",
+            "description": "Justo Bread Studio is an artisan bakery and cafe on Paseo de Montejo in Mérida, specializing in daily sourdough and pastries.",
             "lat": 20.9888798,
             "lng": -89.617227,
             "name": "Justo Bread Studio"

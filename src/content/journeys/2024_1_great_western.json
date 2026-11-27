@@ -51,7 +51,7 @@
         },
         {
             "category": "landmarks",
-            "description": "The Santa Monica Pier is a historic oceanfront pier in Santa Monica, California, famous for its amusement park and Route 66 terminus.",
+            "description": "The Santa Monica Pier is a historic oceanfront pier in Santa Monica, California, home to an amusement park and the Route 66 terminus.",
             "lat": 34.0082821,
             "lng": -118.4987585,
             "name": "Santa Monica Pier"
@@ -86,7 +86,7 @@
         },
         {
             "category": "dining",
-            "description": "The Original Pancake House is a national breakfast chain, with this west Las Vegas location serving its signature Dutch Baby and apple pancakes.",
+            "description": "The Original Pancake House is a Portland-born breakfast chain, and this location in west Las Vegas serves its signature Dutch Baby and apple pancakes.",
             "lat": 36.1136105,
             "lng": -115.2965717,
             "name": "The Original Pancake House"
@@ -107,7 +107,7 @@
         },
         {
             "category": "urban",
-            "description": "The Fremont Street Experience is a pedestrian mall in downtown Las Vegas, famous for its massive overhead LED canopy light shows.",
+            "description": "The Fremont Street Experience is a pedestrian mall in downtown Las Vegas, with light shows on its massive overhead LED canopy.",
             "lat": 36.1707275,
             "lng": -115.1438229,
             "name": "Fremont Street Experience"
@@ -128,7 +128,7 @@
         },
         {
             "category": "landmarks",
-            "description": "The Sphere is a spherical entertainment venue in Las Vegas wrapped in the world's largest LED screen, hosting concerts and immersive films.",
+            "description": "The Sphere is a spherical entertainment venue in Las Vegas, wrapped in the world's largest LED screen and hosting concerts and immersive films.",
             "lat": 36.121217,
             "lng": -115.1620404,
             "name": "Sphere"
@@ -142,7 +142,7 @@
         },
         {
             "category": "lodging",
-            "description": "The Bellagio is a luxury resort and casino on the Las Vegas Strip, famous for its choreographed dancing fountains and conservatory.",
+            "description": "Bellagio is a luxury resort and casino on the Las Vegas Strip, home to choreographed dancing fountains and a conservatory.",
             "lat": 36.1129455,
             "lng": -115.1765067,
             "name": "Bellagio Hotel & Casino"
@@ -198,7 +198,7 @@
         },
         {
             "category": "nature",
-            "description": "Hermit Road is a seven-mile scenic drive along the Grand Canyon's South Rim, linking overlooks such as Hopi Point and Pima Point.",
+            "description": "Hermit Road is a 7-mile scenic drive along the Grand Canyon's South Rim, linking overlooks such as Hopi Point and Pima Point.",
             "lat": 36.0571756,
             "lng": -112.1449252,
             "name": "Hermit Road"
@@ -212,21 +212,21 @@
         },
         {
             "category": "lodging",
-            "description": "This address served as a private home-base stay in Page, Arizona, a convenient overnight base for the journey.",
+            "description": "This address served as a private home-base stay in Page, Arizona, on Manson Mesa near Glen Canyon Dam and Lake Powell.",
             "lat": 36.914989,
             "lng": -111.4625924,
             "name": "425 Elm St"
         },
         {
             "category": "dining",
-            "description": "Domino's Pizza is a national pizza-delivery chain, with this Page, Arizona, location serving as a quick meal stop on the journey.",
+            "description": "Domino's is an international pizza-delivery chain, and this location in Page, Arizona, serves as a quick meal stop.",
             "lat": 36.9154499,
             "lng": -111.4584896,
-            "name": "Domino's Pizza"
+            "name": "Domino's"
         },
         {
             "category": "nature",
-            "description": "Antelope Canyon is a sculpted sandstone slot canyon on Navajo land near Page, Arizona, famous for its light beams and wave-like walls.",
+            "description": "Antelope Canyon is a sculpted sandstone slot canyon on Navajo land near Page, Arizona, known for its light beams and wave-like walls.",
             "lat": 36.8619103,
             "lng": -111.3743302,
             "name": "Antelope Canyon"
@@ -240,14 +240,14 @@
         },
         {
             "category": "lodging",
-            "description": "This address served as a private home-base stay in Orem, Utah, an overnight base along the journey route.",
+            "description": "This address served as a private home-base stay in Orem, Utah, just north of Provo in Utah Valley.",
             "lat": 40.3080582,
             "lng": -111.7057959,
             "name": "425 W 600 N St"
         },
         {
             "category": "dining",
-            "description": "Outback Steakhouse is an Australian-themed American steakhouse chain, with this Provo, Utah, location serving as a familiar dinner stop on the journey.",
+            "description": "Outback Steakhouse is an Australian-themed American steakhouse chain, with this University Parkway location in Orem, Utah, serving as a familiar dinner stop.",
             "lat": 40.272881,
             "lng": -111.6855632,
             "name": "Outback Steakhouse"
@@ -296,7 +296,7 @@
         },
         {
             "category": "nature",
-            "description": "Upper Geyser Basin in Yellowstone National Park holds the world's densest concentration of geysers, including the famous Old Faithful.",
+            "description": "Upper Geyser Basin is a geyser basin in Yellowstone National Park with the world's densest concentration of geysers, including Old Faithful.",
             "lat": 44.460036,
             "lng": -110.8292198,
             "name": "Upper Geyser Basin"
@@ -324,7 +324,7 @@
         },
         {
             "category": "transit",
-            "description": "Bozeman Yellowstone International Airport is Montana's busiest airport, located in Belgrade and serving as a primary gateway to Yellowstone National Park.",
+            "description": "Bozeman Yellowstone International Airport is Montana's busiest airport, located in Belgrade, Montana, and serving as a primary gateway to Yellowstone National Park.",
             "lat": 45.7784043,
             "lng": -111.1612273,
             "name": "Bozeman Yellowstone International Airport"
