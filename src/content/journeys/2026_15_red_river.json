@@ -1,0 +1,287 @@
+{
+    "markers": [
+        {
+            "category": "misc",
+            "description": "Enterprise is a St. Louis-founded car-rental chain dating to 1957, and this Research Boulevard branch in north Austin serves as a practical stop for rental cars.",
+            "lat": 30.3564906,
+            "lng": -97.7160826,
+            "name": "Enterprise Rent-A-Car"
+        },
+        {
+            "category": "dining",
+            "description": "McDonald's is a Chicago-based fast-food chain founded in 1940, and this Interstate 10 location in Katy, Texas, shares a site with a Shell station.",
+            "lat": 29.7763304,
+            "lng": -95.8312806,
+            "name": "McDonald's"
+        },
+        {
+            "category": "misc",
+            "description": "Motor House is an auto-repair shop on East 1st Street near downtown DeRidder, Louisiana, offering oil changes, maintenance, and air-conditioning and heating repairs.",
+            "lat": 30.8463078,
+            "lng": -93.2795138,
+            "name": "Motor House"
+        },
+        {
+            "category": "misc",
+            "description": "Enterprise is a St. Louis-founded car-rental chain dating to 1957, and this Mahlon Street branch in east DeRidder, Louisiana, serves as a practical stop for rental cars.",
+            "lat": 30.8476947,
+            "lng": -93.273622,
+            "name": "Enterprise Rent-A-Car"
+        },
+        {
+            "category": "lodging",
+            "description": "Quality Inn DeRidder is a two-story chain hotel on East 1st Street in DeRidder, Louisiana, with 49 rooms, an outdoor pool, and free breakfast.",
+            "lat": 30.8475035,
+            "lng": -93.2755941,
+            "name": "Quality Inn DeRidder"
+        },
+        {
+            "category": "dining",
+            "description": "Big Thicket BBQ is a Texas-style smokehouse on North Pine Street in DeRidder, Louisiana, begun as a food truck in 2018 and serving brisket and pork ribs.",
+            "lat": 30.8502185,
+            "lng": -93.2887617,
+            "name": "Big Thicket BBQ"
+        },
+        {
+            "category": "nature",
+            "description": "Overlook Park is an Army Corps of Engineers day-use park at Sam Rayburn Dam in Jasper County, Texas, overlooking the 114,500-acre Sam Rayburn Reservoir.",
+            "lat": 31.0608921,
+            "lng": -94.103413,
+            "name": "Overlook Park"
+        },
+        {
+            "category": "dining",
+            "description": "Napoli's is an Italian restaurant on West Lufkin Avenue in downtown Lufkin, Texas, opened in 2023 in the basement of the Perry Building.",
+            "lat": 31.339016,
+            "lng": -94.7292888,
+            "name": "Napoli's Italian Restaurant"
+        },
+        {
+            "category": "landmarks",
+            "description": "The Ellen Trout Zoo is a city-owned zoological park in Lufkin, Texas, opened in 1967 and named for the mother of industrialist Walter Trout.",
+            "lat": 31.371803,
+            "lng": -94.7260956,
+            "name": "Ellen Trout Zoo"
+        },
+        {
+            "category": "nature",
+            "description": "Pecan Acres Park is a 23-acre city park in Nacogdoches, Texas, with an 18-hole disc golf course laid out in its pecan orchard in 1996.",
+            "lat": 31.6160958,
+            "lng": -94.6428649,
+            "name": "Pecan Acres Park"
+        },
+        {
+            "category": "nature",
+            "description": "Love's Lookout is a hilltop roadside park on US 69 north of Jacksonville, Texas, named for peach grower Wesley Love and home to a 1930s fire tower.",
+            "lat": 32.0296996,
+            "lng": -95.2788146,
+            "name": "Love's Lookout"
+        },
+        {
+            "category": "misc",
+            "description": "Target is a national retail chain, and this South Broadway Avenue store in Tyler, Texas, serves as a practical stop for supplies.",
+            "lat": 32.2734226,
+            "lng": -95.3091015,
+            "name": "Target"
+        },
+        {
+            "category": "dining",
+            "description": "Panda Express is a California-born Chinese fast-casual chain founded in 1983, and this South Broadway Avenue location in Tyler, Texas, serves orange chicken and Beijing beef.",
+            "lat": 32.2739158,
+            "lng": -95.3060565,
+            "name": "Panda Express"
+        },
+        {
+            "category": "lodging",
+            "description": "Sleep Inn & Suites Tyler South is a four-story mid-scale hotel on Donnybrook Avenue in Tyler, Texas, with 79 rooms and free hot breakfast.",
+            "lat": 32.287537,
+            "lng": -95.30021,
+            "name": "Sleep Inn & Suites Tyler South"
+        },
+        {
+            "category": "dining",
+            "description": "Noodles & Dumplings is an El Paso-born Chinese restaurant chain, and this Troup Highway location in Tyler, Texas, opened in 2023 with a glass-walled noodle-pulling kitchen.",
+            "lat": 32.3138111,
+            "lng": -95.2749332,
+            "name": "Noodles & Dumplings"
+        },
+        {
+            "category": "nature",
+            "description": "The Tyler Rose Garden is a 14-acre city garden on Rose Park Drive in Tyler, Texas, with some 38,000 rosebushes representing over 500 varieties.",
+            "lat": 32.3453792,
+            "lng": -95.3213605,
+            "name": "Tyler Rose Garden"
+        },
+        {
+            "category": "landmarks",
+            "description": "The Caldwell Zoo is a zoological park on West Martin Luther King Jr. Boulevard in Tyler, Texas, opened in 1953 and home to over 3,000 animals.",
+            "lat": 32.3699838,
+            "lng": -95.3255729,
+            "name": "Caldwell Zoo"
+        },
+        {
+            "category": "nature",
+            "description": "Tyler State Park is a 985-acre park on a 64-acre spring-fed lake north of Tyler, Texas, built by the Civilian Conservation Corps and opened in 1939.",
+            "lat": 32.4807153,
+            "lng": -95.2956984,
+            "name": "Tyler State Park"
+        },
+        {
+            "category": "landmarks",
+            "description": "The Eiffel Tower is a 65-foot replica on South Collegiate Drive in Paris, Texas, built in 1993 and topped with a red cowboy hat in 1998.",
+            "lat": 33.6398789,
+            "lng": -95.5238717,
+            "name": "Eiffel Tower Paris Texas"
+        },
+        {
+            "category": "dining",
+            "description": "Applebee's is a casual-dining chain founded in Decatur, Georgia, in 1980, with this Lamar Avenue location in Paris, Texas, serving as a familiar meal stop.",
+            "lat": 33.6622633,
+            "lng": -95.5047938,
+            "name": "Applebee's Grill + Bar"
+        },
+        {
+            "category": "lodging",
+            "description": "Choctaw Landing is a Choctaw Nation casino resort on State Highway 259A in Hochatown, Oklahoma, opened in 2024 with 100 guest rooms and 600 slot machines.",
+            "lat": 34.1418325,
+            "lng": -94.7430652,
+            "name": "Choctaw Landing Casino & Resort"
+        },
+        {
+            "category": "nature",
+            "description": "Broken Bow Overlook is a roadside viewpoint at Broken Bow Dam near Hochatown, Oklahoma, overlooking the 14,000-acre Broken Bow Lake beside Beavers Bend State Park.",
+            "lat": 34.1551505,
+            "lng": -94.6889711,
+            "name": "Broken Bow Overlook"
+        },
+        {
+            "category": "nature",
+            "description": "Beavers Bend State Park is a 3,482-acre park below Broken Bow Lake near Hochatown, Oklahoma, established in 1937 on a bend of the Mountain Fork River.",
+            "lat": 34.132974,
+            "lng": -94.6886112,
+            "name": "Beavers Bend State Park",
+            "starred": true
+        },
+        {
+            "category": "landmarks",
+            "description": "Heavener Runestone Park is a 55-acre city park on Poteau Mountain near Heavener, Oklahoma, centered on a sandstone slab carved with eight runes first documented in 1923.",
+            "lat": 34.9008936,
+            "lng": -94.5781643,
+            "name": "Heavener Runestone Park"
+        },
+        {
+            "category": "misc",
+            "description": "Lil Marv's Quick Lube is an oil-change shop on East Main Street in Wilburton, Oklahoma, in business since 2002 and offering tire, brake, and alignment service.",
+            "lat": 34.9185867,
+            "lng": -95.3079452,
+            "name": "Lil Marv's Quick Lube"
+        },
+        {
+            "category": "nature",
+            "description": "Robbers Cave State Park is an 8,246-acre park in the Sans Bois Mountains near Wilburton, Oklahoma, named for a cave said to have sheltered outlaw Belle Starr.",
+            "lat": 34.9948496,
+            "lng": -95.3281353,
+            "name": "Robbers Cave State Park"
+        },
+        {
+            "category": "lodging",
+            "description": "Budget Inn Ada is a single-story motel on North Broadway Avenue in Ada, Oklahoma, with in-room refrigerators, microwaves, and a 24-hour front desk.",
+            "lat": 34.7861243,
+            "lng": -96.6792959,
+            "name": "Budget Inn Ada"
+        },
+        {
+            "category": "dining",
+            "description": "Chick-fil-A is a Georgia-born chicken-sandwich chain, and this Lonnie Abbott Boulevard location in Ada, Oklahoma, serves nuggets, waffle fries, and lemonade.",
+            "lat": 34.7908602,
+            "lng": -96.6568139,
+            "name": "Chick-fil-A"
+        },
+        {
+            "category": "landmarks",
+            "description": "The Chickasaw Cultural Center is a 184-acre Chickasaw Nation museum campus on Cooper Memorial Drive in Sulphur, Oklahoma, opened in 2010 with a recreated 18th-century village.",
+            "lat": 34.4932542,
+            "lng": -96.9965627,
+            "name": "Chickasaw Cultural Center"
+        },
+        {
+            "category": "dining",
+            "description": "Aaimpa' Café is a Native American lunch spot inside the Chickasaw Cultural Center in Sulphur, Oklahoma, serving buffalo burgers, Indian tacos, pashofa, and grape dumplings.",
+            "lat": 34.4925443,
+            "lng": -96.9953191,
+            "name": "Aaimpa' Café"
+        },
+        {
+            "category": "nature",
+            "description": "Chickasaw National Recreation Area is a 9,899-acre park near Sulphur, Oklahoma, established in 1976 by merging Platt National Park with Arbuckle National Recreation Area.",
+            "lat": 34.4611597,
+            "lng": -97.0066515,
+            "name": "Chickasaw National Recreation Area"
+        },
+        {
+            "category": "nature",
+            "description": "Wichita Mountains Wildlife Refuge is a 59,020-acre federal refuge near Cache, Oklahoma, protected since 1901 and home to bison reintroduced from the Bronx Zoo in 1907.",
+            "lat": 34.7529269,
+            "lng": -98.6793015,
+            "name": "Wichita Mountains Wildlife Refuge"
+        },
+        {
+            "category": "nature",
+            "description": "Mount Scott is the highest accessible peak in Wichita Mountains Wildlife Refuge, rising to 2,464 feet near Medicine Park, Oklahoma, with a 3-mile summit road.",
+            "lat": 34.7439322,
+            "lng": -98.5319426,
+            "name": "Mount Scott"
+        },
+        {
+            "category": "dining",
+            "description": "Golden Corral is a North Carolina-born buffet chain founded in 1973, and this Northwest Cache Road location in Lawton, Oklahoma, serves as a quick all-you-can-eat stop.",
+            "lat": 34.622869,
+            "lng": -98.4286253,
+            "name": "Golden Corral Buffet & Grill"
+        },
+        {
+            "category": "lodging",
+            "description": "Comfort Inn Wichita Falls is a chain hotel on Westgate Street near Midwestern State University in Wichita Falls, Texas, with an indoor pool and free breakfast.",
+            "lat": 33.8623292,
+            "lng": -98.5346858,
+            "name": "Comfort Inn Wichita Falls Near University"
+        },
+        {
+            "category": "cafes",
+            "description": "Chicha San Chen is a Taiwanese tea chain founded in Taichung in 1998, and this Old Denton Road store in Carrollton, Texas, opened in 2025.",
+            "lat": 32.9768745,
+            "lng": -96.9110411,
+            "name": "Chicha San Chen"
+        },
+        {
+            "category": "dining",
+            "description": "DAQ is a Korean restaurant and bar on Old Denton Road in Carrollton, Texas, serving double-fried chicken, shrimp pancakes, stews, and fried rice bowls.",
+            "lat": 32.9819839,
+            "lng": -96.9078292,
+            "name": "DAQ Korean Style Cuisine & Chicken"
+        },
+        {
+            "category": "misc",
+            "description": "Spaces is an Amsterdam-founded coworking chain, and this center at The Shops at Legacy in Plano offers dedicated desks, private offices, and meeting rooms.",
+            "lat": 33.0784765,
+            "lng": -96.8204276,
+            "name": "Spaces Shops at Legacy"
+        },
+        {
+            "category": "wellness",
+            "description": "LA Fitness is a national gym chain, and this Main Street club in Frisco, Texas, offers weights, cardio, an indoor pool, and a basketball court.",
+            "lat": 33.1543875,
+            "lng": -96.8430766,
+            "name": "LA Fitness"
+        },
+        {
+            "category": "dining",
+            "description": "Dave's Hot Chicken is a Los Angeles-born fast-casual chain, and this South Jack Kultgen Expressway location in Waco, Texas, serves Nashville-style hot chicken tenders and sliders.",
+            "lat": 31.5095836,
+            "lng": -97.1434222,
+            "name": "Dave's Hot Chicken"
+        }
+    ],
+    "name": "Red River",
+    "ordered": true
+}
